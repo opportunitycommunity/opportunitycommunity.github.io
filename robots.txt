@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://opportunitycommunity.github.io/sitemap.xml
